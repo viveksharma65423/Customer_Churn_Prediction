@@ -74,4 +74,4 @@ Predictions are estimates based on the available dataset and model. They should 
 
 Author
 
-Machine Learning Project by Vivek Manoj Sharma
+Machine Learning Project by Vivek Manoj Sharma(gudiya devi)
